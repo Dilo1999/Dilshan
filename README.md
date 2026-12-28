@@ -1,6 +1,6 @@
 # Dilshan Senanayaka
 
-Static portfolio with 11 project case studies. Open index.html directly
+Static portfolio with 16 project case studies. Open index.html directly
 or serve the repository root with any static web server.
 
 ## GitHub Pages
